@@ -7,14 +7,14 @@ round,num,question,options,answer,img1,img2
 1,6,'What were the first artificial Christmas trees, which were used in Germany in the 1880s, made of?',a) Chestnut shells<br/>b) Shredded wrapping paper<br/>c) Goose feathers,c) Goose feathers,charliebrowntree.jpg,goose-feather.jpg
 1,7,'According to RottenTomatoes.com the highest rated Christmas movie of all time is 1940''s <em>The Shop Around the Corner</em> starring James Stewart and Margaret Sullavan. It received a 1990s remake with what title?','a) Sleepless in Seattle<br/>b) You''ve Got Mail<br/>c) While You Were Sleeping','b) You''ve Got Mail',shop-around-the-corner.jpg,youve-got-mail.webp
 1,8,'Who is the only performer on <em>Band Aid</em> to sing their own name in the song?',a) Paul Young<br/>b) Boy George<br/>c) Sting,c) Sting<br/><em>"The bitter sting of tears"</em>,band-aid.jpg,sting.jpg
-2,1,,,Home Alone 2: Lost in New York,picture_round/question_1.jpg,picture_round/answer_1.jpg
-2,2,,,It''s a Wonderful Life,picture_round/question_2.jpg,picture_round/answer_2.jpg
-2,3,,,Love Actually,picture_round/question_3.jpg,picture_round/answer_3.jpg
-2,4,,,Gremlins,picture_round/question_4.jpg,picture_round/answer_4.jpg
-2,5,,,Trading Places,picture_round/question_5.jpg,picture_round/answer_5.jpg
-2,6,,,Little Women,picture_round/question_6.jpg,picture_round/answer_6.jpg
-2,7,,,How The Grinch Stole Christmas,picture_round/question_7.jpg,picture_round/answer_7.jpg
-2,8,,,Miracle on 34th Street,picture_round/question_8.jpg,picture_round/answer_8.jpg
+2,1,,,Meet Me in St Louis,picture_round/question_1.jpg,picture_round/answer_1.jpg
+2,2,,,The Santa Clause,picture_round/question_2.jpg,picture_round/answer_2.jpg
+2,3,,,'Mickey''s Christmas Carol',picture_round/question_3.jpg,picture_round/answer_3.jpg
+2,4,,,Mean Girls,picture_round/question_4.jpg,picture_round/answer_4.jpg
+2,5,,,Home Alone,picture_round/question_5.jpg,picture_round/answer_5.jpg
+2,6,,,While You Were Sleeping,picture_round/question_6.jpg,picture_round/answer_6.jpg
+2,7,,,The Apartment,picture_round/question_7.jpg,picture_round/answer_7.jpg
+2,8,,,Love Actually,picture_round/question_8.jpg,picture_round/answer_8.jpg
 3,1,'In July, two executives from the tech company Astronomer were revealed to be having an affair with each other after being pictured on the kiss-cam of which band''s concert?',,Coldplay,astronomer.png,coldplay.jpg
 3,2,'Following a sponsorship deal in May, what is the new name of Windsor Park stadium?',,Clearer Twist National Stadium at Windsor Park,windsor-park.jpg,clearer-twist.png
 3,3,'Rory McIlroy completed a career grand slam by winning which major tournament in April?',,The Masters,rory.avif,masters.webp
