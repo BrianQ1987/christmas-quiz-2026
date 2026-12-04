@@ -23,14 +23,14 @@ round,num,question,options,answer,img1,img2
 3,6,'The song <em>Golden</em> by Huntrix spent 10 weeks at number one due to the popularity of which Netflix animated movie?',,K-Pop Demon Hunters,golden.webp,kpop.jpg
 3,7,'Which singer refused to appear in court after being subpoenaed by <em>It Ends With Us</em> director Justin Baldoni''s legal team as part of his lawsuit against Blake Lively?',,Taylor Swift,lively.webp,taylor-swift.webp
 3,8,'How long did Katy Perry spend in space on her Blue Origin space flight in April of this year?',,11 minutes,blue-origin.webp,katy-perry.jpg
-4,1,,,Kylie Minogue,question_1.mp3,kylie.png
-4,2,,,Robbie Williams,question_2.mp3,robbie.png
-4,3,,,Madonna,question_3.mp3,madonna.jpg
-4,4,,,Miss Piggy,question_4.mp3,miss-piggy.jpg
-4,5,,,Michael Bublé,question_5.mp3,buble.png
-4,6,,,Eartha Kitt,question_6.mp3,eartha-kitt.jpg
-4,7,,,Shania Twain and Sabrina Carpenter,question_7.mp3,nonsense.png
-4,8,,,Laufey,question_8.mp3,laufey.png
+4,1,,,<em>'Rockin'' Around the Christmas Tree'</em><br>Elmo,question_1.mp3,elmo.jpeg
+4,2,,,<em>White Christmas</em><br>Goofy,question_2.mp3,goofy.jpeg
+4,3,,,<em>Merry Christmas Everybody</em><br>The Smurfs,question_3.mp3,smurfs.jpeg
+4,4,,,<em>The Twelve Days of Christmas</em><br>Winnie the Pooh,question_4.mp3,pooh.jpeg
+4,5,,,<em>Sleigh Ride</em><br>Bert & Ernie,question_5.mp3,elmo2.jpeg
+4,6,,,<em>'Santa Claus is Comin'' to Town'</em><br>Alvin & The Chipmunks,question_6.mp3,alvin.jpeg
+4,7,,,<em>Let it Snow! Let it Snow! Let it Snow!</em><br>Barney,question_7.mp3,barney.jpeg
+4,8,,,<em>Fairytale of New York</em><br>Dustin the Turkey,question_8.mp3,dustin.jpeg
 5,1,'Born on <strong>Christmas Day 1968</strong>. Danish model Helena Christensen first rose to prominence after starring in the 1990 music video for which song?',,<em>Wicked Game</em> by Chris Isaak,helena.jpg,wicked-game.jfif
 5,2,'The Godfather of Soul, James Brown, died on <strong>Christmas Day 2006</strong>. Which actor played Brown in the 2014 biopic <em>Get on Up</em>?',,Chadwick Boseman,james-brown.webp,get-on-up.jpg
 5,3,'Singer, Alannah Myles was born on <strong>Christmas Day 1958</strong>, is best known for her 1990 single <em>Black Velvet</em>.','A Black Velvet cocktail comprises what two drinks?',Guinness and Champagne,alannah.webp,black-velvet.jpg
