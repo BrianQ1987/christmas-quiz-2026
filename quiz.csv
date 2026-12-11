@@ -16,7 +16,7 @@ round,num,question,options,answer,img1,img2
 2,7,,,The Apartment,picture_round/question_7.jpg,picture_round/answer_7.jpg
 2,8,,,Love Actually,picture_round/question_8.jpg,picture_round/answer_8.jpg
 3,1,'Who became the first English player since Michael Owen in 2001 to win FIFA''s <em>Ballon d''Or</em> award?',,Harry Kane,ballon_dor.webp,kane.jpg
-3,2,'In October, what item was singer Kelly Clarkson trying to buy when she the following tweet:<br><em>"You''re an idiot and just lost a huge sale. But y''all should go check out Art of Play in Brooklyn if you enjoy being treated like Julia Roberts character in Pretty Woman. For sure, check it out&#128078;"</em>',,A bird automaton,,bird.webp
+3,2,'In October, what item was singer Kelly Clarkson trying to buy when she sent the following tweet:<br><em>"You''re an idiot and just lost a huge sale. But y''all should go check out Art of Play in Brooklyn if you enjoy being treated like Julia Roberts character in Pretty Woman. For sure, check it out&#128078;"</em>',,A bird automaton,,bird.webp
 3,3,'In order to circumvent strict licensing laws, which multinational supermarket chain opened its first pub <em>The Middle Ale</em> in Dundonald in June of this year?',,Lidl,bar.webp,middle-ale.jpg
 3,4,'<em>Jurassic Park</em> actor Sam Neill died on 13 July this year. Which Northern Irish town was he born in?',,Omagh,sam-neill.jxl,sam-neill.jpg
 3,5,'With an estimated loss of £185m, which Tom Cruise film has been declared the biggest box office flop of all time?',,<em>Digger</em>,tom-cruise.jpg,digger.webp
