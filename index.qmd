@@ -133,11 +133,7 @@ ANSWERS
 # SCORES {.scores background-image="img/backgrounds/scores.png"}
 
 ```{r scores round 1}
-scores %>% 
-  select(Name, Score = `Round 1`) %>% 
-  arrange(desc(Score)) %>% 
-  huxtable() %>% 
-    set_bold(1:nrow(.), 2)
+print_scores(scores, 1)
 ```
 
 # `r round_name(2)` {.round background-image="img/backgrounds/round-2.png"}
@@ -253,12 +249,7 @@ ANSWERS
 # SCORES {.scores background-image="img/backgrounds/scores.png"}
 
 ```{r scores round 2}
-scores %>% 
-  mutate(Score = rowSums(select(., `Round 1`:`Round 2`), na.rm = TRUE)) %>% 
-  select(Name, Score) %>% 
-  arrange(desc(Score)) %>% 
-  huxtable() %>% 
-    set_bold(1:nrow(.), 2)
+print_scores(scores, 2)
 ```
 
 # `r round_name(3)` {.round background-image="img/backgrounds/round-3.png"}
@@ -344,13 +335,7 @@ ANSWERS
 # SCORES {.scores background-image="img/backgrounds/scores.png"}
 
 ```{r scores round 3}
-scores %>% 
-  mutate(Score = rowSums(select(., `Round 1`:`Round 3`), na.rm = TRUE)) %>% 
-  select(Name, Score) %>% 
-  arrange(desc(Score)) %>% 
-  huxtable() %>% 
-    set_bold(1:nrow(.), 2)
-
+print_scores(scores, 3)
 ```
 
 # `r round_name(4)` {.round background-image="img/backgrounds/round-4.png"}
@@ -486,12 +471,7 @@ ANSWERS
 # SCORES {.scores background-image="img/backgrounds/scores.png"}
 
 ```{r scores round 4}
-scores %>% 
-  mutate(Score = rowSums(select(., `Round 1`:`Round 4`), na.rm = TRUE)) %>% 
-  select(Name, Score) %>% 
-  arrange(desc(Score)) %>% 
-  huxtable() %>% 
-    set_bold(1:nrow(.), 2)
+print_scores(scores, 4)
 ```
 
 # `r round_name(5)` {.round background-image="img/backgrounds/round-5.png"}
@@ -605,12 +585,7 @@ ANSWERS
 ::: {#final-scores}
 
 ```{r scores round 5}
-scores %>% 
-  mutate(Score = rowSums(select(., `Round 1`:`Round 5`), na.rm = TRUE)) %>% 
-  select(Name, Score) %>% 
-  arrange(desc(Score)) %>% 
-  huxtable() %>% 
-    set_bold(1:nrow(.), 2)
+print_scores(scores, 5)
 ```
 
 :::

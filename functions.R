@@ -53,3 +53,23 @@ round_name <- function (rnd) {
     pull(title) %>% 
     toupper()
 }
+
+print_scores <- function (scores, rnd) {
+
+  scores_df <- scores
+  
+  scores_df <- if (rnd == 1) {
+    scores_df |> 
+      select(Name, Score = `Round 1`)
+  } else {
+    scores_df %>% 
+      mutate(Score = rowSums(select(., `Round 1`:paste("Round", rnd)), na.rm = TRUE)) |> 
+      select(Name, Score)
+  }
+  
+  scores_df |> 
+    arrange(desc(Score)) %>% 
+    huxtable() %>% 
+    set_bold(1:nrow(.), 2)
+  
+}
