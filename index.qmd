@@ -604,7 +604,7 @@ ANSWERS
 
 # FINAL SCORES {.scores background-image="img/backgrounds/scores.png" data-transition="fade"}
 
-. . .
+::: {#final-scores}
 
 ```{r scores round 5}
 scores %>% 
@@ -614,3 +614,28 @@ scores %>%
   huxtable() %>% 
     set_bold(1:nrow(.), 2)
 ```
+
+:::
+
+```{js}
+
+document.addEventListener("DOMContentLoaded", (event) => {
+
+  const final_scores = document.getElementById("final-scores");
+  const tbody = final_scores.getElementsByTagName("tbody")[0];
+  const trs = tbody.getElementsByTagName("tr");
+  
+  let lowest_visible = trs.length;
+  
+  final_scores.onclick = function () {
+    if (lowest_visible > 0) {
+      lowest_visible -= 1;
+      trs[lowest_visible].style.visibility = "visible";
+    }
+  }
+
+});
+
+
+```
+

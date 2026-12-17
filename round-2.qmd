@@ -29,3 +29,36 @@ rounds <- read.csv("rounds.csv")
 | ![](img/picture_round/question_5.jpg) | ![](img/picture_round/question_6.jpg) | ![](img/picture_round/question_7.jpg) | ![](img/picture_round/question_8.jpg) |
 +---------------------------------------+---------------------------------------+---------------------------------------+---------------------------------------+
 
+```{js}
+
+document.addEventListener("DOMContentLoaded", () => {
+
+  const imgs = document.getElementsByTagName("img");
+
+  for (let i = 0; i < imgs.length; i++) {
+
+    imgs[i].style.cursor = "pointer";
+    imgs[i].title = `Question ${i + 1} - click to open in new tab`;
+
+    imgs[i].onclick = function (event) {
+
+      event.stopPropagation();
+
+      const tab = window.open("", "_blank");
+      const img = tab.document.createElement("img");
+
+      img.src = imgs[i].src;
+      img.style.maxWidth = "100%";
+      img.style.maxHeight = "100vh";
+
+      tab.document.title = `Question ${i + 1}`;
+      tab.document.body.style.margin = "0";
+      tab.document.body.appendChild(img);
+
+    };
+
+  }
+
+});
+
+```

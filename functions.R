@@ -20,7 +20,13 @@ recap_round <- function (rnd) {
     q_row <- round_q %>% 
       filter(num == i)
     
-    ol <- (paste0(ol, "<li><p class='question'>", q_row$question, " ", gsub("<br/>", " ", q_row$options, fixed = TRUE), "</p></li>"))
+    ol <- (paste0(
+      ol,
+      "<li><p class='question'>",
+      gsub("...", "", q_row$question, fixed = TRUE),
+      " ",
+      gsub("<br/>", " ", q_row$options, fixed = TRUE),
+      "</p></li>"))
   }
   
   HTML("<ol>", ol, "</ol>")

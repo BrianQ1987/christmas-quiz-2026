@@ -53,3 +53,7 @@ td audio {
 img {
   margin: auto;
 }
+
+#final-scores tbody tr {
+  visibility: hidden;
+}

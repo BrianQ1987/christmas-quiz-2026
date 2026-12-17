@@ -24,6 +24,3 @@ rounds <- read.csv("rounds.csv")
 # `r round_name(5)` - RECAP {.question .recap background-image="img/backgrounds/question.png"}
 
 `r recap_round(5)`
-
-<img class='quarto-figure r-stretch quarto-figure-center' src='img/sleigh-what-you-see.png'/>
-
