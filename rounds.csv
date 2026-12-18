@@ -1,6 +1,6 @@
-round,title
-1,Selection Box
-2,Holmes for the Holidays
-3,2026
-4,Santa Baby (Part II)
-5,Born on Christmas Day
+round,title,type
+1,Selection Box,standard
+2,Holmes for the Holidays,picture
+3,2026,standard
+4,Santa Baby (Part II),music
+5,Born on Christmas Day,standard

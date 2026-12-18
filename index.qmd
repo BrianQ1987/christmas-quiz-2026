@@ -53,7 +53,6 @@ rounds <- read.csv("rounds.csv")
 
 `r print_question(1, 7)`
 
-
 # QUESTION 8 {.question background-image="img/backgrounds/question.png"}
 
 `r print_question(1, 8)`
@@ -594,16 +593,29 @@ print_scores(scores, 5)
 
 document.addEventListener("DOMContentLoaded", (event) => {
 
-  const final_scores = document.getElementById("final-scores");
-  const tbody = final_scores.getElementsByTagName("tbody")[0];
-  const trs = tbody.getElementsByTagName("tr");
+  const sections = document.getElementsByTagName("section");
   
-  let lowest_visible = trs.length;
-  
-  final_scores.onclick = function () {
-    if (lowest_visible > 0) {
-      lowest_visible -= 1;
-      trs[lowest_visible].style.visibility = "visible";
+  let scoreboards = [];
+  for (let i = 0; i < sections.length; i ++) {
+    const section = sections[i];
+    if (section.classList.contains("scores")) {
+      scoreboards.push(section);
+    }
+  }
+
+  for (let i = 0; i < scoreboards.length; i ++) {
+
+    const scoreboard = scoreboards[i];
+    const tbody = scoreboard.getElementsByTagName("tbody")[0];
+    const trs = tbody.getElementsByTagName("tr");
+    
+    let lowest_visible = trs.length;
+    
+    scoreboard.onclick = function () {
+      if (lowest_visible > 0) {
+        lowest_visible -= 1;
+        trs[lowest_visible].style.visibility = "visible";
+      }
     }
   }
 

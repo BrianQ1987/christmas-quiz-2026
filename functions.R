@@ -55,14 +55,12 @@ round_name <- function (rnd) {
 }
 
 print_scores <- function (scores, rnd) {
-
-  scores_df <- scores
   
   scores_df <- if (rnd == 1) {
-    scores_df |> 
+    scores |> 
       select(Name, Score = `Round 1`)
   } else {
-    scores_df %>% 
+    scores %>% 
       mutate(Score = rowSums(select(., `Round 1`:paste("Round", rnd)), na.rm = TRUE)) |> 
       select(Name, Score)
   }

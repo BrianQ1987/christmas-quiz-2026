@@ -54,6 +54,6 @@ img {
   margin: auto;
 }
 
-#final-scores tbody tr {
+.scores tbody tr {
   visibility: hidden;
 }

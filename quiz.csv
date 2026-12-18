@@ -23,14 +23,14 @@ round,num,question,options,answer,img1,img2
 3,6,'Which Irish band released their fifth album <em>Dopamine Chamber</em>' this year?,,Fontaines D.C.,dopamine-chamber.png,fontaines.webp
 3,7,'On the 3rd July, which celebrity couple''s wedding was officiated by Adam Sandler?',,Taylor Swift and Travis Kelce,sandler.jpg,swift.jpg
 3,8,'What was the name of the comedy thriller series written by Lisa McGee and released by Netflix in February of this year?',,<em>How to Get to Heaven from Belfast</em>,lisa-mcgee.jpg,how-to.webp
-4,1,,,<em>'Rockin'' Around the Christmas Tree'</em><br>Elmo,question_1.mp3,elmo.jpeg
-4,2,,,<em>White Christmas</em><br>Goofy,question_2.mp3,goofy.jpeg
-4,3,,,<em>Merry Christmas Everybody</em><br>The Smurfs,question_3.mp3,smurfs.jpeg
-4,4,,,<em>The Twelve Days of Christmas</em><br>Winnie the Pooh,question_4.mp3,pooh.jpeg
-4,5,,,<em>Sleigh Ride</em><br>Bert & Ernie,question_5.mp3,elmo2.jpeg
-4,6,,,<em>'Santa Claus is Comin'' to Town'</em><br>Alvin & The Chipmunks,question_6.mp3,alvin.jpeg
-4,7,,,<em>Let it Snow! Let it Snow! Let it Snow!</em><br>Barney,question_7.mp3,barney.jpeg
-4,8,,,<em>Fairytale of New York</em><br>Dustin the Turkey,question_8.mp3,dustin.jpeg
+4,1,,,<em>'Rockin'' Around the Christmas Tree'</em><br>Elmo,,elmo.jpeg
+4,2,,,<em>White Christmas</em><br>Goofy,,goofy.jpeg
+4,3,,,<em>Merry Christmas Everybody</em><br>The Smurfs,,smurfs.jpeg
+4,4,,,<em>The Twelve Days of Christmas</em><br>Winnie the Pooh,,pooh.jpeg
+4,5,,,<em>Sleigh Ride</em><br>Bert & Ernie,,elmo2.jpeg
+4,6,,,<em>'Santa Claus is Comin'' to Town'</em><br>Alvin & The Chipmunks,,alvin.jpeg
+4,7,,,<em>Let it Snow! Let it Snow! Let it Snow!</em><br>Barney,,barney.jpeg
+4,8,,,<em>Fairytale of New York</em><br>Dustin the Turkey,,dustin.jpeg
 5,1,'Born on Christmas Day 1899, actor Humphrey Bogart won his only Oscar for playing a rugged steamboat captain in which 1951 film?',,<em>The African Queen</em>,humphrey-bogart.avif,african-queen.webp
 5,2,'Born in Kent on Christmas Day 1945, Noel Redding was the bass player for which American band who performed at Woodstock?',,The Jimi Hendrix Experience,Noel_Redding.png,jimi.jpg
 5,3,'What is the first name of the founder of the Hilton Hotels chain who was born on Christmas Day 1887?',,Conrad,conrad.avif,conrad.avif
