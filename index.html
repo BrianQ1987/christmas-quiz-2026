@@ -334,28 +334,7 @@
 
 <section id="holmes-for-the-holidays---recap" class="title-slide slide level1 question center" data-background-image="img/backgrounds/question.png">
 <h1>HOLMES FOR THE HOLIDAYS - RECAP</h1>
-<table class="caption-top" style="width:99%;">
-<colgroup>
-<col style="width: 24%">
-<col style="width: 24%">
-<col style="width: 24%">
-<col style="width: 24%">
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><img data-src="img/picture_round/question_1.jpg"></td>
-<td><img data-src="img/picture_round/question_2.jpg"></td>
-<td><img data-src="img/picture_round/question_3.jpg"></td>
-<td><img data-src="img/picture_round/question_4.jpg"></td>
-</tr>
-<tr class="even">
-<td><img data-src="img/picture_round/question_5.jpg"></td>
-<td><img data-src="img/picture_round/question_6.jpg"></td>
-<td><img data-src="img/picture_round/question_7.jpg"></td>
-<td><img data-src="img/picture_round/question_8.jpg"></td>
-</tr>
-</tbody>
-</table>
+<p></p><table class="caption-top" style="width:99%;"><colgroup><col style="width: 24%"><col style="width: 24%"><col style="width: 24%"><col style="width: 24%"></colgroup><tbody></tbody><tbody><tr class="odd"><td><img src="img/picture_round/question_1.jpg"></td><td><img src="img/picture_round/question_2.jpg"></td><td><img src="img/picture_round/question_3.jpg"></td><td><img src="img/picture_round/question_4.jpg"></td></tr><tr class="even"><td><img src="img/picture_round/question_5.jpg"></td><td><img src="img/picture_round/question_6.jpg"></td><td><img src="img/picture_round/question_7.jpg"></td><td><img src="img/picture_round/question_8.jpg"></td></tr></tbody></table><p></p>
 </section>
 
 <section id="holmes-for-the-holidays-1" class="title-slide slide level1 round center" data-background-image="img/backgrounds/round-2.png">
@@ -657,40 +636,7 @@
 
 <section id="santa-baby-part-ii---recap" class="title-slide slide level1 question recap center" data-background-image="img/backgrounds/question.png">
 <h1>SANTA BABY (PART II) - RECAP</h1>
-<table class="caption-top">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><p>SONG #1</p>
-<audio src="music/question_1.mp3" controls="">
-</audio>
-<p>SONG #2</p>
-<audio src="music/question_2.mp3" controls="">
-</audio>
-<p>SONG #3</p>
-<audio src="music/question_3.mp3" controls="">
-</audio>
-<p>SONG #4</p>
-<audio src="music/question_4.mp3" controls="">
-</audio></td>
-<td><p>SONG #5</p>
-<audio src="music/question_5.mp3" controls="">
-</audio>
-<p>SONG #6</p>
-<audio src="music/question_6.mp3" controls="">
-</audio>
-<p>SONG #7</p>
-<audio src="music/question_7.mp3" controls="">
-</audio>
-<p>SONG #8</p>
-<audio src="music/question_8.mp3" controls="">
-</audio></td>
-</tr>
-</tbody>
-</table>
+<p></p><table class="caption-top">         <colgroup>           <col style="width: 50%">           <col style="width: 50%">         </colgroup>         <tbody>           <tr class="odd">           <td><p> SONG #1</p><audio src="music/question_1.mp3" controls=""></audio><p> SONG #2</p><audio src="music/question_2.mp3" controls=""></audio><p> SONG #3</p><audio src="music/question_3.mp3" controls=""></audio><p> SONG #4</p><audio src="music/question_4.mp3" controls=""></audio></td><td><p> SONG #5</p><audio src="music/question_5.mp3" controls=""></audio><p> SONG #6</p><audio src="music/question_6.mp3" controls=""></audio><p> SONG #7</p><audio src="music/question_7.mp3" controls=""></audio><p> SONG #8</p><audio src="music/question_8.mp3" controls=""></audio></td>           </tr>         </tbody>       </table><p></p>
 </section>
 
 <section id="santa-baby-part-ii-1" class="title-slide slide level1 round center" data-background-image="img/backgrounds/round-4.png">
@@ -950,15 +896,7 @@
 
 document.addEventListener("DOMContentLoaded", (event) => {
 
-  const sections = document.getElementsByTagName("section");
-  
-  let scoreboards = [];
-  for (let i = 0; i < sections.length; i ++) {
-    const section = sections[i];
-    if (section.classList.contains("scores")) {
-      scoreboards.push(section);
-    }
-  }
+  const scoreboards = document.querySelectorAll("section.scores");
 
   for (let i = 0; i < scoreboards.length; i ++) {
 

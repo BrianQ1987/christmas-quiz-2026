@@ -171,11 +171,7 @@ print_scores(scores, 1)
 
 # `r round_name(2)` - RECAP {.question background-image="img/backgrounds/question.png"}
 
-+---------------------------------------+---------------------------------------+---------------------------------------+---------------------------------------+
-| ![](img/picture_round/question_1.jpg) | ![](img/picture_round/question_2.jpg) | ![](img/picture_round/question_3.jpg) | ![](img/picture_round/question_4.jpg) |
-+---------------------------------------+---------------------------------------+---------------------------------------+---------------------------------------+
-| ![](img/picture_round/question_5.jpg) | ![](img/picture_round/question_6.jpg) | ![](img/picture_round/question_7.jpg) | ![](img/picture_round/question_8.jpg) |
-+---------------------------------------+---------------------------------------+---------------------------------------+---------------------------------------+
+`r recap_round(2)`
 
 # `r round_name(2)` {.round background-image="img/backgrounds/round-2.png"}
 
@@ -373,31 +369,7 @@ print_scores(scores, 3)
 
 # `r round_name(4)` - RECAP {.question .recap background-image="img/backgrounds/question.png"}
 
-+---------------------------------------------+---------------------------------------------+
-| SONG #1                                     | SONG #5                                     |
-|                                             |                                             |
-| <audio src="music/question_1.mp3" controls> | <audio src="music/question_5.mp3" controls> |
-|                                             |                                             |
-| </audio>                                    | </audio>                                    |
-|                                             |                                             |
-| SONG #2                                     | SONG #6                                     |
-|                                             |                                             |
-| <audio src="music/question_2.mp3" controls> | <audio src="music/question_6.mp3" controls> |
-|                                             |                                             |
-| </audio>                                    | </audio>                                    |
-|                                             |                                             |
-| SONG #3                                     | SONG #7                                     |
-|                                             |                                             |
-| <audio src="music/question_3.mp3" controls> | <audio src="music/question_7.mp3" controls> |
-|                                             |                                             |
-| </audio>                                    | </audio>                                    |
-|                                             |                                             |
-| SONG #4                                     | SONG #8                                     |
-|                                             |                                             |
-| <audio src="music/question_4.mp3" controls> | <audio src="music/question_8.mp3" controls> |
-|                                             |                                             |
-| </audio>                                    | </audio>                                    |
-+---------------------------------------------+---------------------------------------------+
+`r recap_round(4)`
 
 # `r round_name(4)` {.round background-image="img/backgrounds/round-4.png"}
 
@@ -593,15 +565,7 @@ print_scores(scores, 5)
 
 document.addEventListener("DOMContentLoaded", (event) => {
 
-  const sections = document.getElementsByTagName("section");
-  
-  let scoreboards = [];
-  for (let i = 0; i < sections.length; i ++) {
-    const section = sections[i];
-    if (section.classList.contains("scores")) {
-      scoreboards.push(section);
-    }
-  }
+  const scoreboards = document.querySelectorAll("section.scores");
 
   for (let i = 0; i < scoreboards.length; i ++) {
 
